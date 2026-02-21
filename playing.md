@@ -26,3 +26,6 @@ Playing. So..
 
 ## theremin
 [Theremin - Play your own musical synth with delay, feedback & scuzz](https://femurdesign.com/theremin/)
+
+## practice tools
+[PracticeLoop - Slow Down & Loop YouTube Videos for Practice](https://teal-semifreddo-cad4ad.netlify.app/)
